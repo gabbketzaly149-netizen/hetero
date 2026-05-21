@@ -1,0 +1,17 @@
+Dataset: SHD
+Device: cuda
+Seed: 1000
+Directory results/00th_110ab_00rest_00reset\seed1000 already exists
+=> no checkpoint found at 'results/00th_110ab_00rest_00reset\seed1000\model_last.pth'
+E:\zxuser_e\gthb_pj\neural_heterogenrity_main\neural_heterogeneity-main\SHD
+E:\zxuser_e\gthb_pj\neural_heterogenrity_main\neural_heterogeneity-main\SHD\dataset/train.h5
+Class list: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+Number of training data: 8128
+Number of test data: 2264
+1ab_1het:   0%|          | 0/300 [00:00<?, ?it/s]Starting Epoch 1 loop...
+
+Epoch 1 Training:   0%|          | 0/127 [00:00<?, ?it/s][AFirst batch generated successfully!
+
+Epoch 1 Training:   1%|          | 1/127 [01:31<3:12:32, 91.69s/it][A
+Epoch 1 Training:   2%|¨‡         | 2/127 [03:04<3:12:10, 92.24s/it][A
+Epoch 1 Training:   2%|¨‡         | 3/127 [04:45<3:19:08, 96.36s/it][A

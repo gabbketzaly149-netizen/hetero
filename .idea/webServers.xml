@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="3bf14e9a-2638-4e41-a9f2-69bccfc40754" name="guphome">
+        <fileTransfer rootFolder="/root/tmp/pycharm_project_929" accessType="SFTP" host="connect.bjb2.seetacloud.com" port="12232" sshConfigId="2968690d-0864-4ec6-886f-c60f794a2b8c" sshConfig="root@connect.bjb2.seetacloud.com:12232 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
